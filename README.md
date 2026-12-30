@@ -13,9 +13,9 @@
   <img src="Images/marioDev_Banner.gif" width="100%">
 </p>
 
-Product & AI Engineer at Kuika building multi-tenant MCP gateways, agentic LLM platforms, and real-time computer vision systems. B.S. in Computer Engineering from Bilkent University.
+Building multi-tenant MCP gateways, agentic LLM platforms, and real-time computer vision systems
 
-## Experience
+<!-- ## Experience
 
 **Product & AI Engineer**, Kuika, Istanbul, Türkiye (June 2025 - Present)
 - Built a computer vision analytics platform (SAMv3, YOLOv8, DINOv3, OpenCV, Kafka), improving efficiency by 34%.
@@ -31,7 +31,7 @@ Product & AI Engineer at Kuika building multi-tenant MCP gateways, agentic LLM p
 - Built and shipped a short-term rental management platform serving 120+ active tenants and 250+ properties, and an AI support agent using the OpenAI Assistants API, cutting response times 68%.
 
 **SWE Team Lead**, Neostellar, Ankara, Türkiye (June 2023 - Sept 2023)
-- Led 5 engineers on UAV autopilot and ground station for TEKNOFEST (Python, OpenCV, Navio2, Jetson Nano).
+- Led 5 engineers on UAV autopilot and ground station for TEKNOFEST (Python, OpenCV, Navio2, Jetson Nano). -->
 
 ## Projects
 
@@ -39,17 +39,17 @@ Product & AI Engineer at Kuika building multi-tenant MCP gateways, agentic LLM p
 | --- | --- | --- |
 | [Lazarus](https://shayanusman.com/lazarus/) ([Repo](https://github.com/SCORPIA2004/lazarus)) | Decentralized swarm localization for GNSS-denied UAVs. XFeat and LightGlue match downward imagery to satellite maps, and aircraft share pose, relative range, bearing, and landmark data over lossy links. Gating cut false fixes from 72 to 0 and drift by 91.3% in three-UAV simulation and single-UAV PX4 SITL. | C++, Python, PyTorch, OpenCV, ROS 2, PX4 |
 | [NeuraSpec](https://shayanusman.com/neuraspec/) ([Repo](https://github.com/SCORPIA2004/NeuraSpec)) | Medical MRI analytics for MS lesion detection, volumetry, tracking, and fine-tuned MedGemma report writing. Built in Python, PyTorch, and OpenCV with Hacettepe Neurology (conference paper, ECTRIMS 2025 poster), winning 3rd place in under 12 hours at the Sabancı x Insider NeuroBridge Hackathon. | Python, PyTorch, OpenCV, MedGemma, React, FastAPI |
-| [Helios](https://shayanusman.com/helios/) | Selected top 5 of 90+ teams across Türkiye to pitch at UN COP31. Open-source app that turns roof pins and photos into 3D shade models, daytime solar scores, and verified installer bids. | Three.js, JavaScript, HTML/CSS |
+| [Helios](https://shayanusman.com/helios/) | Selected top 5 of 90+ teams across Türkiye to pitch at **[UN COP31](https://youtu.be/_XVWrbAnJ1M?list=LL&t=9509)**. Open-source app that turns roof pins and photos into 3D shade models, daytime solar scores, and verified installer bids. | Three.js, JavaScript, HTML/CSS |
 | [CrewOK](https://shayanusman.com/crewok/) ([App Store](https://apps.apple.com/tr/app/crewok/id6787191738)) | Offline disaster-response app with Bluetooth LE mesh messaging, one-tap safe check-in, and a rescue beacon, shipped to the Apple App Store. | React Native, Expo, TypeScript, Supabase, PostgreSQL |
 | [Dynamic Object Throwing with RRT Path Planning](https://github.com/TunaSaygin/Cs-449-Ball-Thrower-Catcher-bot) | Robotic throw-and-catch system with vision-based object tracking, multi-robot coordination, and RRT motion planning under Dr. Özgür S. Oğuz. | Python, RRT, RAI, ROS |
 | [CommitSense](https://github.com/SCORPIA2004/commitsense) | VS Code extension that generates structured commit messages from code diffs using LLMs. | TypeScript, LLMs, VS Code Extension APIs |
 | [Bilkent Campus Connect](https://github.com/SCORPIA2004/CampusConnect) | Student connection web app built for CS 319. | MongoDB, Express.js, React, Node.js |
 | [AvASys Ground Control System](https://github.com/SCORPIA2004/AvASys-Ground-Control-System) | Flight controller and ground control software for monitoring and commanding unmanned UAVs. | Python, PySide6, QtDesigner, Arduino |
 
-## Education
+<!-- ## Education
 
 **Bilkent University**, Ankara, Türkiye  
-B.S. in Computer Engineering, 60% Merit Scholarship (Sept 2021 - Jan 2026)
+B.S. in Computer Engineering, 60% Merit Scholarship (Sept 2021 - Jan 2026) -->
 
 ## Technical Skills
 
